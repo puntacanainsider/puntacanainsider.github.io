@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /portal.html
 
-Sitemap: https://www.puntacanaexcursions.com/sitemap.xml
+Sitemap: https://www.puntacanainsiderexcursions.com/sitemap.xml
