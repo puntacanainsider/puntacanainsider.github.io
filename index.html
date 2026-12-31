@@ -464,20 +464,6 @@ dialog.pasos .in{padding:18px}.psh{display:flex;align-items:center;gap:10px;marg
 .flb{margin-top:8px}.flr .flc{background:#f2fafa;border:1px solid #cfe7e6;border-radius:12px;padding:10px 12px;margin-top:8px;color:#022243}.flc small{display:block;color:#52687a}
 .flgr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px;font-size:13px}.flgr span{min-width:0;overflow-wrap:anywhere}
 
-/* Lake Park: foto por paquete y actividades con foto (31-dic) */
-.lkpk{margin:10px 0 14px}.lkpk .lko{margin-top:0;border-top-left-radius:0;border-top-right-radius:0}
-.lkim{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px 14px 0 0;aspect-ratio:16/10;background:#d9eef0;scrollbar-width:none}.lkim::-webkit-scrollbar{display:none}
-.lkim img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;cursor:zoom-in}
-.lkimw{position:relative}.lkzi{position:absolute;right:10px;bottom:10px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;font-size:16px;pointer-events:none}
-.lkdots{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);display:flex;gap:6px;pointer-events:none}.lkdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55);box-shadow:0 0 2px rgba(0,0,0,.4)}.lkdots i.on{background:#fff}
-.lkas{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.lkaw{position:relative}.lkaw:has(.lka[hidden]){display:none}
-.lka{display:flex!important;flex-direction:column;align-items:stretch;padding:0!important;border-radius:14px!important;overflow:hidden;width:100%;text-align:center}
-.lka img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.lka span{padding:7px 4px;font-size:14px}
-.lka[aria-pressed=true]{box-shadow:0 0 0 3px rgba(20,163,181,.35)}.lka[aria-pressed=true] span::before{content:"✓ "}
-.lkz{all:unset;cursor:zoom-in;position:absolute;top:6px;right:6px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;font-size:15px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
-@media (hover:hover){.lkim img{transition:transform .3s}.lkim:hover img{transform:scale(1.04)}}
-
 /* logo más grande */
 header img{height:78px}#lang span{display:inline!important;font-size:13px}@media (max-width:420px){header img{height:66px}#lang{padding:7px 8px;gap:4px}#lang span{font-size:12px}#mir{padding:7px 10px;font-size:12.5px}.hr{gap:6px}}@media (max-width:360px){header img{height:64px}}
 /* Coco: burbuja más pequeña */
@@ -1526,8 +1512,7 @@ send({n:BYO===4?u2.nm:u2.nb},[["excursion_id",BYID[BYO]],["opcion",x2.opn[BYO]],
 m.scrollTop=0;m.showModal();MDFX.start(m.querySelector(".in"),m)}
 function byAnim(card){return MDFX.cardFx(card)}
 
-const LKLOGO="img/76-f75cf0.webp";const LKIMG="img/77-41516a.webp",LKH="img/78-9dcc9a.webp",LKPI=[["img/130-aae7f6.webp"],["img/131-34961a.webp","img/132-bc4d05.webp"],["img/133-48972f.webp"],["img/134-d4eaa1.webp"]],LKAI=["img/135-87f40f.webp","img/136-2906fa.webp","img/137-8182a1.webp"];
-var LKG=["img/79-0c788b.webp","img/80-1e3b58.webp","img/81-4dbf94.webp","img/82-8a8b43.webp","img/83-e7c445.webp","img/84-300497.webp","img/85-a579f8.webp"];
+const LKLOGO="img/76-f75cf0.webp";const LKIMG="img/77-41516a.webp",LKH="img/78-9dcc9a.webp",LKG=["img/79-0c788b.webp","img/80-1e3b58.webp","img/81-4dbf94.webp","img/82-8a8b43.webp","img/83-e7c445.webp","img/84-300497.webp","img/85-a579f8.webp"];
 const LKFX=(()=>{
 const TAU=Math.PI*2,rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)],cl=(v,a,b)=>Math.max(a,Math.min(b,v)),eo=u=>1-Math.pow(1-u,3),lp=(a,b,t)=>a+(b-a)*t;
 let dlg,lay={},cB,xB,cF,xF,raf=0,last=0,T=0,on=false,dpr=1,W=0,H=0,low=false,mode="calm",modeEnd=0,timers=[],DR=null,BN=[],PN=[],lastEv=0,SY=0;
@@ -1749,9 +1734,9 @@ const stp=(k,l,s,id)=>`<div class="mkq"${id?` id="${id}"`:""}><span>${l}${s?` <s
 m.innerHTML=`<button class="x" type="button" aria-label="${c.x}" id="cl">×</button><div class="lkh" style="background-image:url(${LKH})"><div class="lkhe"><small>${c.cs}</small><img loading="lazy" decoding="async" class="lgo" src="${LKLOGO}" alt="Caribbean Lake Park"></div></div><div class="in"><p class="sai">${c.intro}</p><div class="byg">${LKG.map(g=>`<img loading="lazy" decoding="async" src="${g}" alt="">`).join("")}</div>
 <div class="lkw" data-k="jet"></div>
 <section class="lkp"><h3>${c.inc}</h3>${ul(c.ini,"sack")}</section>
-<section class="lkp"><h3>${c.pk}</h3>${c.pn.map((n,i)=>`<div class="lkpk"><div class="lkimw"><div class="lkim">${LKPI[i].map((u,j)=>`<img src="${u}" alt="${E(n[0])}" loading="lazy" data-p="${i}" data-j="${j}">`).join("")}</div>${LKPI[i].length>1?`<span class="lkdots">${LKPI[i].map((_,j)=>`<i${j?"":' class="on"'}></i>`).join("")}</span>`:""}<span class="lkzi" aria-hidden="true">🔍</span></div><button type="button" class="lko" aria-pressed="false" data-i="${i}"><span class="lkn"><b>${E(n[0])}</b><small>${E(n[1])}</small></span><span class="lkv"><b>US$${LKP[i].a}</b><small>${LKP[i].c?c.ad+" · "+c.ni+" US$"+LKP[i].c:c.nv}</small></span></button></div>`).join("")}</section>
+<section class="lkp"><h3>${c.pk}</h3>${c.pn.map((n,i)=>`<button type="button" class="lko" aria-pressed="false" data-i="${i}"><span class="lkn"><b>${E(n[0])}</b><small>${E(n[1])}</small></span><span class="lkv"><b>US$${LKP[i].a}</b><small>${LKP[i].c?c.ad+" · "+c.ni+" US$"+LKP[i].c:c.nv}</small></span></button>`).join("")}</section>
 <div class="lkw" data-k="kart"></div>
-<section class="lkp"><h3>${c.ac}</h3><p class="note" id="lkah"></p><div class="lkas">${c.an.map((n,i)=>`<div class="lkaw"><button type="button" class="lka" aria-pressed="false" data-i="${i}"><img src="${LKAI[i]}" alt="" loading="lazy"><span>${E(n)}</span></button><button type="button" class="lkz" data-i="${i}" aria-label="🔍 ${E(n)}">🔍</button></div>`).join("")}</div><p class="note">${c.aj}</p><h3>${c.tu}</h3><div class="lkts"><button type="button" class="lkt" aria-pressed="true" data-i="0"><b>${c.tm}</b><small></small></button><button type="button" class="lkt" aria-pressed="false" data-i="1"><b>${c.ta}</b><small></small></button></div></section>
+<section class="lkp"><h3>${c.ac}</h3><p class="note" id="lkah"></p><div class="lkas">${c.an.map((n,i)=>`<button type="button" class="lka" aria-pressed="false" data-i="${i}">${E(n)}</button>`).join("")}</div><p class="note">${c.aj}</p><h3>${c.tu}</h3><div class="lkts"><button type="button" class="lkt" aria-pressed="true" data-i="0"><b>${c.tm}</b><small></small></button><button type="button" class="lkt" aria-pressed="false" data-i="1"><b>${c.ta}</b><small></small></button></div></section>
 <section class="lkp"><h3 class="hp">${c.hotel}</h3><input class="fld hpi" id="lks" type="text" autocomplete="off" placeholder="${c.hph}"><div class="hl" id="lkl" hidden></div><h3>${c.dt}</h3><div class="mkds" id="lkd"></div><div class="mkcal" id="lkcal" hidden></div><p class="note">${c.note0}</p></section>
 <div class="lkw" data-k="dirt"></div>
 <section class="lkp"><h3>${c.pe}</h3>${stp("a",c.a1)}${stp("c",c.a2,"","lkrc")}${stp("i",c.a3,c.a3s)}<div hidden>${stp("k",c.a4,c.a4s)}</div><p class="note">${c.pn2}</p><p class="note" id="lkpf" hidden><b>${c.pf}</b></p></section>
@@ -2579,11 +2564,6 @@ function start(d){stop();if(!d)return;tile=tile||mk();c=document.createElement("
 function stop(){cancelAnimationFrame(raf);if(c)c.remove();c=null}
 return {start,stop}})();
 new MutationObserver(()=>{const m=$("m");if(m&&m.open&&m.className==="edm"&&!m.querySelector(".edcau"))EDCAU.start(m);if(m&&(!m.open||m.className!=="edm"))EDCAU.stop()}).observe($("m"),{attributes:true,attributeFilter:["class","open"]});
-
-document.addEventListener("scroll",e=>{const t=e.target;if(!t.classList||!t.classList.contains("lkim"))return;const k=Math.round(t.scrollLeft/t.clientWidth);t.parentElement.querySelectorAll(".lkdots i").forEach((d,i)=>d.classList.toggle("on",i===k))},true);
-/* Lake Park: tocar la foto del paquete la agranda; la lupa de cada actividad la agranda sin elegirla */
-document.addEventListener("click",e=>{const z=e.target.closest(".lkz");if(z){e.stopPropagation();e.preventDefault();try{tglb(+z.dataset.i,LKAI.map(s=>({s})))}catch(x){}return}
-const im=e.target.closest(".lkim img");if(im){e.stopPropagation();const p=+im.dataset.p;try{tglb(+im.dataset.j,LKPI[p].map(s=>({s})))}catch(x){}}},true);
 var INST=(()=>{let ev=null;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),sa=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
 const TXI={es:{t:"¿Guardar Punta Cana Insider en tu teléfono?",s:"Tu reserva, tus excursiones y Coco, a un toque.",y:"Guardar",n:"Seguir en línea",i:"En Safari toca Compartir ⬆️ y luego «Agregar a inicio».",ok:"Entendido"},
 en:{t:"Save Punta Cana Insider to your phone?",s:"Your booking, your tours and Coco, one tap away.",y:"Save",n:"Keep using online",i:"In Safari tap Share ⬆️ and then “Add to Home Screen”.",ok:"Got it"},
